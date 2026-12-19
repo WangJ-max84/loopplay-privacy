@@ -111,5 +111,45 @@
     "trigger": {
       "url-filter": "^https?://([^/]+\\.)?outbrain\\.com/"
     }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": "^https?://([^/]+\\.)?scorecardresearch\\.com/"
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": "^https?://([^/]+\\.)?quantserve\\.com/"
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": "^https?://([^/]+\\.)?hotjar\\.com/"
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": "^https?://([^/]+\\.)?clarity\\.ms/"
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": "^https?://([^/]+\\.)?fullstory\\.com/"
+    }
   }
 ]
