@@ -4,7 +4,7 @@
       "type": "block"
     },
     "trigger": {
-      "url-filter": ".*://.*\\.doubleclick\\.net/.*"
+      "url-filter": "^https?://([^/]+\\.)?doubleclick\\.net/"
     }
   },
   {
@@ -12,7 +12,7 @@
       "type": "block"
     },
     "trigger": {
-      "url-filter": ".*://.*\\.googlesyndication\\.com/.*"
+      "url-filter": "^https?://([^/]+\\.)?googlesyndication\\.com/"
     }
   },
   {
@@ -20,7 +20,7 @@
       "type": "block"
     },
     "trigger": {
-      "url-filter": ".*://.*\\.googleadservices\\.com/.*"
+      "url-filter": "^https?://([^/]+\\.)?googleadservices\\.com/"
     }
   },
   {
@@ -28,7 +28,7 @@
       "type": "block"
     },
     "trigger": {
-      "url-filter": ".*://.*\\.google-analytics\\.com/.*"
+      "url-filter": "^https?://([^/]+\\.)?google-analytics\\.com/"
     }
   },
   {
@@ -36,7 +36,7 @@
       "type": "block"
     },
     "trigger": {
-      "url-filter": ".*://.*\\.googletagmanager\\.com/.*"
+      "url-filter": "^https?://([^/]+\\.)?googletagmanager\\.com/"
     }
   },
   {
@@ -44,7 +44,7 @@
       "type": "block"
     },
     "trigger": {
-      "url-filter": ".*/pagead/.*"
+      "url-filter": "^https?://[^/]+/pagead/"
     }
   },
   {
@@ -77,7 +77,7 @@
       "type": "block"
     },
     "trigger": {
-      "url-filter": ".*://.*\\.amazon-adsystem\\.com/.*"
+      "url-filter": "^https?://([^/]+\\.)?amazon-adsystem\\.com/"
     }
   },
   {
@@ -85,7 +85,7 @@
       "type": "block"
     },
     "trigger": {
-      "url-filter": ".*://.*\\.adsrvr\\.org/.*"
+      "url-filter": "^https?://([^/]+\\.)?adsrvr\\.org/"
     }
   },
   {
@@ -93,7 +93,7 @@
       "type": "block"
     },
     "trigger": {
-      "url-filter": ".*://.*\\.criteo\\.com/.*"
+      "url-filter": "^https?://([^/]+\\.)?criteo\\.com/"
     }
   },
   {
@@ -101,7 +101,7 @@
       "type": "block"
     },
     "trigger": {
-      "url-filter": ".*://.*\\.taboola\\.com/.*"
+      "url-filter": "^https?://([^/]+\\.)?taboola\\.com/"
     }
   },
   {
@@ -109,7 +109,7 @@
       "type": "block"
     },
     "trigger": {
-      "url-filter": ".*://.*\\.outbrain\\.com/.*"
+      "url-filter": "^https?://([^/]+\\.)?outbrain\\.com/"
     }
   }
 ]
