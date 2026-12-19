@@ -1,0 +1,139 @@
+[
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": ".*://.*\\.doubleclick\\.net/.*"
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": ".*://.*\\.googlesyndication\\.com/.*"
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": ".*://.*\\.googleadservices\\.com/.*"
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": ".*://.*\\.google-analytics\\.com/.*"
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": ".*://.*\\.googletagmanager\\.com/.*"
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": ".*/pagead/.*"
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": ".*/api/stats/ads.*"
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": ".*/ptracking.*"
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": ".*://.*\\.youtube\\.com/api/stats/qoe.*"
+    }
+  },
+  {
+    "action": {
+      "selector": ".ytp-ad-overlay-container, .ytp-ad-text-overlay, #player-ads, ytd-ad-slot-renderer, ytd-in-feed-ad-layout-renderer, ytd-banner-promo-renderer, ytd-promoted-sparkles-web-renderer, .ytp-ad-image-overlay",
+      "type": "css-display-none"
+    },
+    "trigger": {
+      "if-domain": [
+        "*youtube.com",
+        "*youtube-nocookie.com"
+      ],
+      "url-filter": ".*"
+    }
+  },
+  {
+    "action": {
+      "selector": ".stream-display-ad__wrapper, [data-a-target='video-ad-label']",
+      "type": "css-display-none"
+    },
+    "trigger": {
+      "if-domain": [
+        "*twitch.tv"
+      ],
+      "url-filter": ".*"
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": ".*://.*\\.amazon-adsystem\\.com/.*"
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": ".*://.*\\.adsrvr\\.org/.*"
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": ".*://.*\\.criteo\\.com/.*"
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": ".*://.*\\.taboola\\.com/.*"
+    }
+  },
+  {
+    "action": {
+      "type": "block"
+    },
+    "trigger": {
+      "url-filter": ".*://.*\\.outbrain\\.com/.*"
+    }
+  }
+]
