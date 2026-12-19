@@ -49,30 +49,6 @@
   },
   {
     "action": {
-      "type": "block"
-    },
-    "trigger": {
-      "url-filter": ".*/api/stats/ads.*"
-    }
-  },
-  {
-    "action": {
-      "type": "block"
-    },
-    "trigger": {
-      "url-filter": ".*/ptracking.*"
-    }
-  },
-  {
-    "action": {
-      "type": "block"
-    },
-    "trigger": {
-      "url-filter": ".*://.*\\.youtube\\.com/api/stats/qoe.*"
-    }
-  },
-  {
-    "action": {
       "selector": ".ytp-ad-overlay-container, .ytp-ad-text-overlay, #player-ads, ytd-ad-slot-renderer, ytd-in-feed-ad-layout-renderer, ytd-banner-promo-renderer, ytd-promoted-sparkles-web-renderer, .ytp-ad-image-overlay",
       "type": "css-display-none"
     },
